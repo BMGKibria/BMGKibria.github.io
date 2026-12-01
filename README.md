@@ -14,7 +14,7 @@ Then visit `http://localhost:8000`.
 
 ## Publishing
 
-The GitHub Actions workflow in `.github/workflows/pages.yml` deploys the repository root to GitHub Pages whenever changes are pushed to `main`, or when the workflow is run manually. The repository’s Pages source must be set to **GitHub Actions** in **Settings → Pages**.
+GitHub Pages serves the repository root from the `main` branch. Changes pushed to `main` are published automatically.
 
 ## Updating content
 
