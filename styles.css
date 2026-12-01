@@ -689,6 +689,25 @@ a:focus-visible {
   white-space: nowrap;
 }
 
+.publication-links {
+  display: grid;
+  justify-items: start;
+  gap: 4px;
+  padding-top: 4px;
+}
+
+.repo-link {
+  color: #647170;
+  font-size: 9px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.repo-link span {
+  color: var(--orange);
+}
+
 .doi-link span {
   color: var(--orange);
 }
@@ -1083,9 +1102,16 @@ a:focus-visible {
     font-size: 9px;
   }
 
-  .doi-link {
+  .publication-links {
     grid-column: 2;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 12px;
     margin-top: -6px;
+    padding-top: 0;
+  }
+
+  .doi-link {
     padding-left: 0;
   }
 
