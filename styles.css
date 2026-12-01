@@ -278,14 +278,14 @@ a:focus-visible {
 }
 
 .hero-portrait {
-  justify-self: center;
-  width: min(100%, 390px);
+  justify-self: end;
+  width: min(100%, 280px);
   margin-top: 12px;
 }
 
 .portrait-frame {
   position: relative;
-  padding: 12px;
+  aspect-ratio: 2 / 3;
   background: var(--green-light);
 }
 
@@ -300,7 +300,7 @@ a:focus-visible {
 .portrait-frame img {
   display: block;
   width: 100%;
-  aspect-ratio: 2 / 3;
+  height: 100%;
   object-fit: cover;
   object-position: center 34%;
   filter: saturate(0.82);
@@ -950,9 +950,9 @@ a:focus-visible {
   }
 
   .hero-portrait {
-    width: min(83%, 340px);
-    justify-self: start;
-    margin-left: 13px;
+    width: min(74%, 250px);
+    justify-self: end;
+    margin-right: 13px;
   }
 
   .hero-watermark {
