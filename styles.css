@@ -300,7 +300,7 @@ a:focus-visible {
 .portrait-frame img {
   display: block;
   width: 100%;
-  aspect-ratio: 1;
+  aspect-ratio: 2 / 3;
   object-fit: cover;
   object-position: center 34%;
   filter: saturate(0.82);
