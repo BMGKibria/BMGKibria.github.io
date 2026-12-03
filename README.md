@@ -1,6 +1,6 @@
 # B. M. Golam Kibria — Academic Portfolio
 
-A responsive, static portfolio for research, selected papers, books, teaching courses, conference and seminar presentations, editorial service, awards, and academic projects. The site is served from this repository with GitHub Pages.
+A responsive, static portfolio for education, research, selected papers, books, teaching courses, conference and seminar presentations, editorial service, awards, and academic projects. The site is served from this repository with GitHub Pages.
 
 ## Local preview
 
@@ -18,7 +18,7 @@ GitHub Pages serves the repository root from the `main` branch. Changes pushed t
 
 ## Updating content
 
-- Edit the biography, projects, selected publications, books, teaching courses, presentations, editorial service, and awards in `index.html`.
+- Edit the biography, education, projects, selected publications, books, teaching courses, presentations, editorial service, and awards in `index.html`.
 - The complete CV-derived publication list is in `publications.html`.
 - Adjust layout, colors, and responsive styles in `styles.css`.
 - Replace `assets/golam-kibria.png` only with an authorized profile image.
