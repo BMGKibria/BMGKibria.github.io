@@ -917,6 +917,155 @@ a:focus-visible {
   font-size: 10px;
 }
 
+.talks-section {
+  padding-top: 24px;
+  padding-bottom: 105px;
+}
+
+.talk-list {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid #c9cbc2;
+  list-style: none;
+}
+
+.talk-item {
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  gap: 22px;
+  padding: 20px 0;
+  border-bottom: 1px solid #c9cbc2;
+}
+
+.talk-year {
+  padding-top: 3px;
+  color: var(--orange);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+
+.talk-item h3 {
+  margin: 0 0 6px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.talk-item p {
+  max-width: 930px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.editorial-section {
+  padding-block: 94px 100px;
+  background: #e9ece5;
+}
+
+.editorial-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 20px;
+}
+
+.editorial-panel,
+.award-panel {
+  padding: 26px 28px;
+  background: var(--white);
+}
+
+.editorial-panel h3,
+.award-panel h3 {
+  margin: 0 0 18px;
+  color: var(--green);
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.editorial-list {
+  columns: 2;
+  column-gap: 28px;
+  margin: 0;
+  padding-left: 17px;
+  color: #43504b;
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.editorial-list li {
+  break-inside: avoid;
+  margin: 0 0 10px;
+  padding-left: 2px;
+}
+
+.editorial-list li::marker {
+  color: var(--orange);
+  font-size: 0.8em;
+}
+
+.editorial-list strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.editorial-note {
+  margin: 18px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid #dfe1da;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.editorial-note strong {
+  color: var(--green);
+}
+
+.awards-section {
+  padding-block: 100px 108px;
+}
+
+.award-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: start;
+  gap: 20px;
+}
+
+.award-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  color: #43504b;
+  font-size: 10px;
+  line-height: 1.7;
+  list-style: none;
+}
+
+.award-list li {
+  position: relative;
+  padding-left: 16px;
+}
+
+.award-list li::before {
+  position: absolute;
+  top: 0.7em;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--orange);
+  content: "";
+}
+
 .contact-section {
   background: var(--green);
   color: var(--white);
@@ -1052,6 +1201,11 @@ a:focus-visible {
     grid-column: span 2;
     min-height: 260px;
   }
+
+  .editorial-grid,
+  .award-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 620px) {
@@ -1155,6 +1309,41 @@ a:focus-visible {
 
   .section {
     padding-block: 76px;
+  }
+
+  .talks-section {
+    padding-block: 62px 76px;
+  }
+
+  .talk-item {
+    grid-template-columns: 37px 1fr;
+    gap: 12px;
+    padding-block: 17px;
+  }
+
+  .talk-item h3 {
+    font-size: 16px;
+  }
+
+  .talk-item p,
+  .editorial-list,
+  .editorial-note,
+  .award-list {
+    font-size: 10px;
+  }
+
+  .editorial-section,
+  .awards-section {
+    padding-block: 68px 76px;
+  }
+
+  .editorial-panel,
+  .award-panel {
+    padding: 22px 20px;
+  }
+
+  .editorial-list {
+    columns: 1;
   }
 
   .about-section,
