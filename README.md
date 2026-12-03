@@ -18,7 +18,10 @@ GitHub Pages serves the repository root from the `main` branch. Changes pushed t
 
 ## Updating content
 
-- Edit the biography, projects, publications, and books in `index.html`.
+- Edit the biography, projects, selected publications, and books in `index.html`.
+- The complete CV-derived publication list is in `publications.html`.
 - Adjust layout, colors, and responsive styles in `styles.css`.
 - Replace `assets/golam-kibria.png` only with an authorized profile image.
 - Keep personal mailing addresses and phone/fax numbers out of this public site.
+
+The complete publication list contains citations from the supplied November 2026 CV. Items marked “To appear” retain the status wording in that CV. This site links to DOI and scholarly search records; it does not host publisher PDFs or unprovided data and figures.
